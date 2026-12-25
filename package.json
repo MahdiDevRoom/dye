@@ -1,0 +1,14 @@
+{
+  "scripts": {
+    "dev": "bun --watch src",
+    "test": "bun test ./dev/test.ts",
+    "test:w": "bun --watch test ./dev/test.ts",
+    "build": "bun run dev/build.ts"
+  },
+  "dependencies": {
+    "ansi": "github:mahdidevroom/ansi"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.5.0"
+  }
+}
